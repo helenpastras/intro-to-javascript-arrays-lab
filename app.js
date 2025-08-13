@@ -62,29 +62,59 @@ console.log('Exercise 11 result:', odds);
 
 const fizz = [];
 const buzz = [];
+const fizzbuzz = [];
+
 for (const number of nums) {
   if (number % 3 === 0) {
   console.log(number + " is fizz");
   
-    // number.push = odds;
-    // odds.push = [numbers];
-} else if  (number % 5 === 0)
+  fizz.push(number);
+} else if  (number % 5 === 0){
     console.log(number + " is buzz");
-
+    buzz.push(number);
+}
+else (number % 5 ===0 && number % 3 ===0)
+    console.log(number + " is fizzbuzz");
+    fizzbuzz.push(number);
+};
 console.log('Exercise 12 Results:');
 console.log('  fizz:', fizz);
 console.log('  buzz:', buzz);
-// console.log('  fizzbuzz:', fizzbuzz);
-};
+console.log('  fizzbuzz:', fizzbuzz);
 
 // Exercise 13: Retrieve the last array
-// const numArrays = [
-// 	[100, 5, 23],
-// 	[15, 21, 72, 9],
-// 	[45, 66],
-// 	[7, 81, 90]
-// ];
+const numArrays = [
+	[100, 5, 23],
+	[15, 21, 72, 9],
+	[45, 66],
+	[7, 81, 90]
+];
+console.dir(numArrays);
+const numList = numArrays[3];
 
-// console.log('Exercise 13 result:', numList);
+console.log('Exercise 13 result:', numList);
 
 // Exercise 14: Accessing within nested arrays
+
+const num = [];
+num.push(numArrays[2][1]);
+
+console.log('Exercise 14 result:', num);
+
+// Exercise 15: Nested array sum
+// Use nested loops or `forEach()` methods to sum up all numbers within 
+//    `numArrays` nested arrays.
+   
+// 2) Assign the sum to a variable called `total`.
+
+
+// Complete Exercise 15 in the space below:
+
+let total = 0;
+numArrays.forEach((num) => {  
+  total = total + num;
+  console.log(total)
+});
+console.log('Exercise 15 result:\n', total);
+// I am not sure why this is giving me a wonky ist of all the arrays in the array values
+// and not the sums; from the examples in the lectures this sould work, but I can't put my finger on the issue.
