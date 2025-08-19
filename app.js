@@ -44,14 +44,11 @@ console.log('Exercise 10 result:', hasSoup);
 // Exercise 11: Odd numbers from an array
 
 const nums = [100, 5, 23, 15, 21, 72, 9, 45, 66, 7, 81, 90];
-console.log (nums);
 const odds = [];
 for (const number of nums) {
   if (number % 2 === 1) {
-  console.log(number + " is odd");
-  
-    // number.push = odds;
-    // odds.push = [numbers];
+    odds.push(number);
+    console.log(number + " is odd");
 } else {
     console.log(number + " is even");
 }
@@ -65,17 +62,16 @@ const buzz = [];
 const fizzbuzz = [];
 
 for (const number of nums) {
-  if (number % 3 === 0) {
-  console.log(number + " is fizz");
-  
-  fizz.push(number);
-} else if  (number % 5 === 0){
-    console.log(number + " is buzz");
-    buzz.push(number);
-}
-else (number % 5 ===0 && number % 3 ===0)
+  if (number % 5 ===0 && number % 3 ===0){
     console.log(number + " is fizzbuzz");
     fizzbuzz.push(number);
+  } else if (number % 3 === 0) {
+  console.log(number + " is fizz");
+    fizz.push(number);
+  } else if  (number % 5 === 0){
+    console.log(number + " is buzz");
+    buzz.push(number);
+  } 
 };
 console.log('Exercise 12 Results:');
 console.log('  fizz:', fizz);
@@ -111,9 +107,10 @@ console.log('Exercise 14 result:', num);
 // Complete Exercise 15 in the space below:
 
 let total = 0;
-numArrays.forEach((num) => {  
-  total = total + num;
-  console.log(total)
+numArrays.forEach((innerArray) => {  
+  innerArray.forEach((num) =>{
+    total = total + num;
+  })
 });
 console.log('Exercise 15 result:\n', total);
 // I am not sure why this is giving me a wonky ist of all the arrays in the array values
